@@ -1,3 +1,3 @@
 # Examples
 
-* [[Deutsche Bahn arrivals table and annotations|db-timetable]]
+* [[Deutsche Bahn arrivals table and annotations|Deutsche-Bahn-Arrivals]]
